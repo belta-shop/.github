@@ -1,4 +1,4 @@
-# Full Stack E-Commerce Platform
+# Beltashop | Full Stack E-Commerce Platform
 
 <p align="center">
   <img src="./preview.jpeg" alt="Project Preview" style="width: 100%; height: auto;" />
