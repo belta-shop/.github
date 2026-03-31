@@ -1,6 +1,8 @@
 # Full Stack E-Commerce Platform
 
-![Project Preview](./preview.jpeg)
+<p align="center">
+  <img src="./preview.jpeg" alt="Project Preview" style="width: 100%; height: auto;" />
+</p>
 
 ## 📌 Summary
 A scalable full-stack e-commerce platform designed with multi-role support, secure authentication, and high performance. The system includes JWT-based authentication combined with OTP verification, multi-language support, background job processing, and a set of well-structured RESTful APIs.
