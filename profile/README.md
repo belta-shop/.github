@@ -1,7 +1,7 @@
 # Beltashop | Full Stack E-Commerce Platform
 
 <p align="center">
-  <img src="./preview.jpeg" alt="Project Preview" style="width: 100%; height: auto;" />
+  <img src="./preview.jpg" alt="Project Preview" style="width: 100%; height: auto;" />
 </p>
 
 ## 📌 Summary
